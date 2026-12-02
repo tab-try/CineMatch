@@ -1,0 +1,43 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Environment variables & secrets
+.env
+.streamlit/secrets.toml
+
+# Local SQLite database & poster cache
+*.db
+*.sqlite
+*.sqlite3
+data/watchlist.db
+data/poster_cache.json
+
+# Generated/large raw and processed datasets & model artifacts
+data/raw/*.csv
+data/raw/*.zip
+data/processed/*.parquet
+data/processed/*.csv
+data/processed/*.json
+models/*.joblib
+models/*.pkl
+
+# Keep directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/demo/.gitkeep
+!models/.gitkeep
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
